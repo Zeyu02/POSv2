@@ -1,0 +1,15 @@
+/* stylelint-disable at-rule-no-unknown */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* stylelint-enable at-rule-no-unknown */
+
+html, body {
+  height: 100%;
+}
+
+body {
+  /* stylelint-disable-next-line at-rule-no-unknown */
+  @apply bg-primary-50/60 text-slate-900;
+}
+
